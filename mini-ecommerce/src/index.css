@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@utility input {
+  @apply border rounded-lg p-2 w-10/12
+}
+
+@utility card {
+  @apply bg-sky-100 rounded-lg border border-gray-100 shadow-md h-80 flex flex-col justify-between
+}
+
+@utility label {
+  @apply font-bold text-xl self-start pl-4
+}

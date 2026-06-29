@@ -1,0 +1,33 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "iphone 12 pro",
+      "price": 1000,
+      "description": "iphone 12 Pro. Phone",
+      "image": "https://www.phonemart.ng/wp-content/uploads/2021/04/images-1-13.jpeg"
+    },
+    {
+      "id": "2",
+      "title": "camera",
+      "price": 500,
+      "description": "camera mobile phone.",
+      "image": "https://i5.walmartimages.com/seo/Canon-EOS-5D-Mark-IV-DSLR-Camera-with-24-105mm-F-4L-II-Lens_761467b2-8369-4e43-bf35-7081f5fd4b87.5eb0e5b2f2866d05f02de5638f409d7b.jpeg"
+    },
+    {
+      "image": "http://www.con.com",
+      "title": "test",
+      "price": "344",
+      "description": "desx",
+      "id": "ekuycBn7988"
+    },
+    {
+      "image": "https://security",
+      "title": "retdg",
+      "price": "435",
+      "description": "fbfng",
+      "id": "BW4ZLcAOTaM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
